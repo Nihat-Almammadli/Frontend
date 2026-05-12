@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amber">#B07000</color>
+    <color name="amber_bg">#FFF6E0</color>
+    <color name="bg_page">#F0EBE6</color>
+    <color name="bg_screen">#F0EBE6</color>
+    <color name="blue">#1A5FAA</color>
+    <color name="blue_bg">#E8F1FD</color>
+    <color name="gold">#C07C10</color>
+    <color name="gold_bg">#FFF3D6</color>
+    <color name="green">#1E7C52</color>
+    <color name="green_bg">#E6F5EE</color>
+    <color name="ink">#17120E</color>
+    <color name="ink_10">#F2EDE9</color>
+    <color name="ink_20">#DDD2CC</color>
+    <color name="ink_40">#B09A8E</color>
+    <color name="ink_5">#FAF7F5</color>
+    <color name="ink_60">#7A6255</color>
+    <color name="ink_80">#3D2F27</color>
+    <color name="orange">#E85D20</color>
+    <color name="orange_2">#FF7A3D</color>
+    <color name="orange_bg">#FFF0EA</color>
+    <color name="orange_bg2">#FFE5D5</color>
+    <color name="orange_dk">#B8420E</color>
+    <color name="red">#C0321E</color>
+    <color name="red_bg">#FDECEA</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="avatar_lg">80dp</dimen>
+    <dimen name="avatar_md">48dp</dimen>
+    <dimen name="avatar_sm">36dp</dimen>
+    <dimen name="bnav_height">64dp</dimen>
+    <dimen name="card_elevation">2dp</dimen>
+    <dimen name="radius_full">999dp</dimen>
+    <dimen name="radius_lg">20dp</dimen>
+    <dimen name="radius_md">14dp</dimen>
+    <dimen name="radius_sm">8dp</dimen>
+    <dimen name="radius_xl">28dp</dimen>
+    <dimen name="screen_padding">18dp</dimen>
+    <dimen name="space_lg">24dp</dimen>
+    <dimen name="space_md">16dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_xl">32dp</dimen>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_xxl">48dp</dimen>
+    <dimen name="text_hero">36sp</dimen>
+    <dimen name="text_lg">16sp</dimen>
+    <dimen name="text_md">14sp</dimen>
+    <dimen name="text_sm">12sp</dimen>
+    <dimen name="text_xl">20sp</dimen>
+    <dimen name="text_xs">10sp</dimen>
+    <dimen name="text_xxl">26sp</dimen>
+    <string name="active_feeders">fəal qidalandırıcı</string>
+    <string name="all_time">Ömürlük</string>
+    <string name="already_have_account">Hesabınız var? Daxil olun</string>
+    <string name="app_name">Catolog</string>
+    <string name="app_tagline">Küçə pişiklərini birlikdə qidalandıraq</string>
+    <string name="cancel">Ləğv et</string>
+    <string name="cats_fed_count">%d+ pişik qidalandırıldı</string>
+    <string name="claim_mission">Missiyanı götür</string>
+    <string name="close">Bağla</string>
+    <string name="comment">Şərh</string>
+    <string name="confirm_password">Şifrəni təsdiqləyin</string>
+    <string name="done">Hazır</string>
+    <string name="edit_profile">Profili redaktə et</string>
+    <string name="email">E-poçt</string>
+    <string name="error_generic">Xəta baş verdi. Yenidən cəhd edin.</string>
+    <string name="feed">Sosial Lent</string>
+    <string name="feeder">Qidalandırıcı</string>
+    <string name="follow">İzlə</string>
+    <string name="follower">İzləyici</string>
+    <string name="followers">İzləyicilər</string>
+    <string name="following">İzlənənlər</string>
+    <string name="forgot_password">Şifrəni unutdunuz?</string>
+    <string name="full_name">Ad Soyad</string>
+    <string name="get_started">Başlayaq</string>
+    <string name="i_want_to_feed">Pişikləri qidalandırmaq istəyirəm</string>
+    <string name="i_want_to_follow">İzləmək istəyirəm</string>
+    <string name="leaderboard">Liderler Cədvəli</string>
+    <string name="like">Bəyən</string>
+    <string name="loading">Yüklənir…</string>
+    <string name="login">Daxil ol</string>
+    <string name="logout">Çıxış</string>
+    <string name="mission_available">Mövcuddur</string>
+    <string name="mission_completed">Tamamlandı</string>
+    <string name="mission_detail">Missiya Detalı</string>
+    <string name="mission_in_progress">Davam edir</string>
+    <string name="mission_points">%d xal</string>
+    <string name="missions">Missiyalar</string>
+    <string name="monthly">Aylıq</string>
+    <string name="my_missions">Missiyalarım</string>
+    <string name="nav_feed">Lent</string>
+    <string name="nav_leaderboard">Reytinq</string>
+    <string name="nav_missions">Missiyalar</string>
+    <string name="nav_profile">Profil</string>
+    <string name="near_me">Mənə yaxın</string>
+    <string name="no_account">Hesabınız yoxdur? Qeydiyyatdan keçin</string>
+    <string name="no_internet">İnternet bağlantısı yoxdur</string>
+    <string name="password">Şifrə</string>
+    <string name="points">Xal</string>
+    <string name="profile">Profil</string>
+    <string name="rank">Sıra</string>
+    <string name="register">Qeydiyyat</string>
+    <string name="retry">Yenidən cəhd et</string>
+    <string name="save">Yadda saxla</string>
+    <string name="settings">Parametrlər</string>
+    <string name="start_mission">Missiyanı başlat</string>
+    <string name="step_of">%d / %d</string>
+    <string name="steps">Addımlar</string>
+    <string name="submit_photo">Fotonu təsdiqlə</string>
+    <string name="success">Uğurlu</string>
+    <string name="take_photo">Foto çək</string>
+    <string name="time_remaining">Qalan vaxt: %s</string>
+    <string name="total_points">Ümumi xal</string>
+    <string name="unfollow">İzləməyi dayandır</string>
+    <string name="upload_photo">Foto yüklə</string>
+    <string name="username">İstifadəçi adı</string>
+    <style name="Theme.Catolog" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/orange</item>
+        <item name="colorPrimaryVariant">@color/orange_dk</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/orange_2</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/bg_page</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+    </style>
+    <style name="Theme.Catolog.Splash" parent="Theme.Catolog">
+        <item name="android:statusBarColor">@color/ink</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Widget.Catolog.BottomNav" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="android:background">@color/white</item>
+        <item name="itemIconTint">@color/bnav_icon_color</item>
+        <item name="itemTextColor">@color/bnav_icon_color</item>
+        <item name="itemRippleColor">@color/orange_bg</item>
+        <item name="elevation">8dp</item>
+    </style>
+    <style name="Widget.Catolog.Button.Ghost" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/ink_20</item>
+        <item name="android:textColor">@color/ink_60</item>
+        <item name="cornerRadius">99dp</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+    <style name="Widget.Catolog.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:backgroundTint">@color/orange</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">99dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+    </style>
+    <style name="Widget.Catolog.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">14dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">@color/white</item>
+    </style>
+    <style name="Widget.Catolog.TextInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxStrokeColor">@color/ink_20</item>
+        <item name="hintTextColor">@color/ink_60</item>
+        <item name="android:textColorHint">@color/ink_40</item>
+    </style>
+</resources>

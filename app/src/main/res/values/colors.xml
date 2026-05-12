@@ -1,0 +1,34 @@
+<resources>
+    <!-- Brand -->
+    <color name="orange">#E85D20</color>
+    <color name="orange_2">#FF7A3D</color>
+    <color name="orange_dk">#B8420E</color>
+    <color name="orange_bg">#FFF0EA</color>
+    <color name="orange_bg2">#FFE5D5</color>
+
+    <!-- Neutrals -->
+    <color name="ink">#17120E</color>
+    <color name="ink_80">#3D2F27</color>
+    <color name="ink_60">#7A6255</color>
+    <color name="ink_40">#B09A8E</color>
+    <color name="ink_20">#DDD2CC</color>
+    <color name="ink_10">#F2EDE9</color>
+    <color name="ink_5">#FAF7F5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="bg_page">#F0EBE6</color>
+    <color name="bg_screen">#F0EBE6</color>
+
+    <!-- Semantic -->
+    <color name="green">#1E7C52</color>
+    <color name="green_bg">#E6F5EE</color>
+    <color name="amber">#B07000</color>
+    <color name="amber_bg">#FFF6E0</color>
+    <color name="red">#C0321E</color>
+    <color name="red_bg">#FDECEA</color>
+    <color name="blue">#1A5FAA</color>
+    <color name="blue_bg">#E8F1FD</color>
+
+    <!-- Gold -->
+    <color name="gold">#C07C10</color>
+    <color name="gold_bg">#FFF3D6</color>
+</resources>

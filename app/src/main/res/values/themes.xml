@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Catolog" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/orange</item>
+        <item name="colorPrimaryVariant">@color/orange_dk</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/orange_2</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/bg_page</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+    </style>
+
+    <style name="Theme.Catolog.Splash" parent="Theme.Catolog">
+        <item name="android:statusBarColor">@color/ink</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Bottom Navigation -->
+    <style name="Widget.Catolog.BottomNav" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="android:background">@color/white</item>
+        <item name="itemIconTint">@color/bnav_icon_color</item>
+        <item name="itemTextColor">@color/bnav_icon_color</item>
+        <item name="itemRippleColor">@color/orange_bg</item>
+        <item name="elevation">8dp</item>
+    </style>
+
+    <!-- Button Primary -->
+    <style name="Widget.Catolog.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:backgroundTint">@color/orange</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">99dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+    </style>
+
+    <!-- Button Ghost -->
+    <style name="Widget.Catolog.Button.Ghost" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/ink_20</item>
+        <item name="android:textColor">@color/ink_60</item>
+        <item name="cornerRadius">99dp</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- Card -->
+    <style name="Widget.Catolog.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">14dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">@color/white</item>
+    </style>
+
+    <!-- Input field -->
+    <style name="Widget.Catolog.TextInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxStrokeColor">@color/ink_20</item>
+        <item name="hintTextColor">@color/ink_60</item>
+        <item name="android:textColorHint">@color/ink_40</item>
+    </style>
+
+</resources>

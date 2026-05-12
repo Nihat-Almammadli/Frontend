@@ -1,0 +1,258 @@
+[
+    {
+        "merged": "com.example.catologapp-debug-52:/navigation_nav_graph.xml.flat",
+        "source": "com.example.catologapp-main-54:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_ic_mission.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/ic_mission.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.catologapp-main-54:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.catologapp-main-54:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_chip_orange.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/chip_orange.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_fragment_login.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_fragment_home.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_fragment_register.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/fragment_register.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_activity_main.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_bg_mission_icon.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/bg_mission_icon.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_ic_profile.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_item_leaderboard.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/item_leaderboard.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.catologapp-main-54:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.catologapp-main-54:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/color_bnav_icon_color.xml.flat",
+        "source": "com.example.catologapp-main-54:/color/bnav_icon_color.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.catologapp-main-54:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_fragment_splash.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/fragment_splash.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_fragment_leaderboard.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/fragment_leaderboard.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_view_filter_pill.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/view_filter_pill.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_item_feed_post.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/item_feed_post.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_item_mission_step.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/item_mission_step.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_ic_play.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/ic_play.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_ic_pause.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/ic_pause.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_fragment_mission_detail.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/fragment_mission_detail.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_fragment_ai_camera.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/fragment_ai_camera.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_fragment_profile.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_fragment_feed.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/fragment_feed.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_item_mission_card.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/item_mission_card.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_ic_location.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/ic_location.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_fragment_edit_profile.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/fragment_edit_profile.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/navigation_home_nav_graph.xml.flat",
+        "source": "com.example.catologapp-main-54:/navigation/home_nav_graph.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.catologapp-main-54:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_ic_paw.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/ic_paw.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_chip_muted.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/chip_muted.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_bg_step_complete.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/bg_step_complete.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_fragment_mission_list.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/fragment_mission_list.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_bg_circle_orange.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/bg_circle_orange.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.catologapp-main-54:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_bg_step_number.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/bg_step_number.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.catologapp-main-54:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_ic_leaderboard.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/ic_leaderboard.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/font_instrument_serif.ttf.flat",
+        "source": "com.example.catologapp-main-54:/font/instrument_serif.ttf"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_ic_back.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.catologapp-main-54:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_item_mission.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/item_mission.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_ic_camera.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/ic_camera.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.catologapp-main-54:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_chip_amber.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/chip_amber.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/font_plus_jakarta_sans.ttf.flat",
+        "source": "com.example.catologapp-main-54:/font/plus_jakarta_sans.ttf"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_ic_location_pin.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/ic_location_pin.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.catologapp-main-54:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_ic_feed.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/ic_feed.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_fragment_photo_submit.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/fragment_photo_submit.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_pill_tab_inactive.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/pill_tab_inactive.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.catologapp-main-54:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_chip_white_translucent.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/chip_white_translucent.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_pill_tab_active.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/pill_tab_active.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/xml_file_paths.xml.flat",
+        "source": "com.example.catologapp-main-54:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/layout_fragment_post_detail.xml.flat",
+        "source": "com.example.catologapp-main-54:/layout/fragment_post_detail.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.catologapp-main-54:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_chip_green.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/chip_green.xml"
+    },
+    {
+        "merged": "com.example.catologapp-debug-52:/drawable_ic_like.xml.flat",
+        "source": "com.example.catologapp-main-54:/drawable/ic_like.xml"
+    }
+]

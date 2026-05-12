@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/home_nav_graph"
+    app:startDestination="@id/feedFragment">
+
+    <fragment
+        android:id="@+id/feedFragment"
+        android:name="com.catolog.app.ui.feed.FeedFragment"
+        android:label="@string/nav_feed"
+        tools:layout="@layout/fragment_feed">
+        <action
+            android:id="@+id/action_feed_to_postDetail"
+            app:destination="@id/postDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/postDetailFragment"
+        android:name="com.catolog.app.ui.feed.PostDetailFragment"
+        android:label="Post"
+        tools:layout="@layout/fragment_post_detail">
+        <argument
+            android:name="postId"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/missionListFragment"
+        android:name="com.catolog.app.ui.mission.MissionListFragment"
+        android:label="@string/missions"
+        tools:layout="@layout/fragment_mission_list">
+        <action
+            android:id="@+id/action_missionList_to_missionDetail"
+            app:destination="@id/missionDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/missionDetailFragment"
+        android:name="com.catolog.app.ui.mission.MissionDetailFragment"
+        android:label="@string/mission_detail"
+        tools:layout="@layout/fragment_mission_detail">
+        <argument
+            android:name="missionId"
+            app:argType="long" />
+        <action
+            android:id="@+id/action_missionDetail_to_photoSubmit"
+            app:destination="@id/photoSubmitFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/photoSubmitFragment"
+        android:name="com.catolog.app.ui.mission.PhotoSubmitFragment"
+        android:label="Foto Təqdimi"
+        tools:layout="@layout/fragment_photo_submit">
+        <argument android:name="missionId" app:argType="long" />
+        <argument android:name="stepIndex" app:argType="integer" />
+        <argument android:name="stepTitle" app:argType="string" />
+        <action
+            android:id="@+id/action_photoSubmit_self"
+            app:destination="@id/photoSubmitFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/leaderboardFragment"
+        android:name="com.catolog.app.ui.leaderboard.LeaderboardFragment"
+        android:label="@string/leaderboard"
+        tools:layout="@layout/fragment_leaderboard" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.catolog.app.ui.profile.ProfileFragment"
+        android:label="@string/profile"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profile_to_editProfile"
+            app:destination="@id/editProfileFragment" />
+        <action
+            android:id="@+id/action_profile_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/home_nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/editProfileFragment"
+        android:name="com.catolog.app.ui.profile.EditProfileFragment"
+        android:label="@string/edit_profile"
+        tools:layout="@layout/fragment_edit_profile" />
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.catolog.app.ui.auth.LoginFragment"
+        android:label="Giriş"
+        tools:layout="@layout/fragment_login" />
+
+</navigation>

@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.catolog.app.ui.leaderboard.LeaderboardViewModel

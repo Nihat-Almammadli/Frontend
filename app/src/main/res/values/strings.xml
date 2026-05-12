@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">Catolog</string>
+    <string name="app_tagline">Küçə pişiklərini birlikdə qidalandıraq</string>
+
+    <!-- Auth -->
+    <string name="login">Daxil ol</string>
+    <string name="register">Qeydiyyat</string>
+    <string name="email">E-poçt</string>
+    <string name="password">Şifrə</string>
+    <string name="username">İstifadəçi adı</string>
+    <string name="full_name">Ad Soyad</string>
+    <string name="confirm_password">Şifrəni təsdiqləyin</string>
+    <string name="already_have_account">Hesabınız var? Daxil olun</string>
+    <string name="no_account">Hesabınız yoxdur? Qeydiyyatdan keçin</string>
+    <string name="forgot_password">Şifrəni unutdunuz?</string>
+    <string name="get_started">Başlayaq</string>
+    <string name="feeder">Qidalandırıcı</string>
+    <string name="follower">İzləyici</string>
+    <string name="i_want_to_feed">Pişikləri qidalandırmaq istəyirəm</string>
+    <string name="i_want_to_follow">İzləmək istəyirəm</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_feed">Lent</string>
+    <string name="nav_missions">Missiyalar</string>
+    <string name="nav_leaderboard">Reytinq</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Mission -->
+    <string name="missions">Missiyalar</string>
+    <string name="mission_detail">Missiya Detalı</string>
+    <string name="claim_mission">Missiyanı götür</string>
+    <string name="start_mission">Missiyanı başlat</string>
+    <string name="mission_in_progress">Davam edir</string>
+    <string name="mission_available">Mövcuddur</string>
+    <string name="mission_completed">Tamamlandı</string>
+    <string name="mission_points">%d xal</string>
+    <string name="steps">Addımlar</string>
+    <string name="step_of">%d / %d</string>
+    <string name="take_photo">Foto çək</string>
+    <string name="upload_photo">Foto yüklə</string>
+    <string name="submit_photo">Fotonu təsdiqlə</string>
+    <string name="time_remaining">Qalan vaxt: %s</string>
+    <string name="near_me">Mənə yaxın</string>
+
+    <!-- Feed -->
+    <string name="feed">Sosial Lent</string>
+    <string name="like">Bəyən</string>
+    <string name="comment">Şərh</string>
+    <string name="follow">İzlə</string>
+    <string name="unfollow">İzləməyi dayandır</string>
+
+    <!-- Leaderboard -->
+    <string name="leaderboard">Liderler Cədvəli</string>
+    <string name="monthly">Aylıq</string>
+    <string name="all_time">Ömürlük</string>
+    <string name="rank">Sıra</string>
+    <string name="points">Xal</string>
+
+    <!-- Profile -->
+    <string name="profile">Profil</string>
+    <string name="edit_profile">Profili redaktə et</string>
+    <string name="my_missions">Missiyalarım</string>
+    <string name="total_points">Ümumi xal</string>
+    <string name="followers">İzləyicilər</string>
+    <string name="following">İzlənənlər</string>
+    <string name="logout">Çıxış</string>
+    <string name="settings">Parametrlər</string>
+
+    <!-- General -->
+    <string name="loading">Yüklənir…</string>
+    <string name="error_generic">Xəta baş verdi. Yenidən cəhd edin.</string>
+    <string name="no_internet">İnternet bağlantısı yoxdur</string>
+    <string name="retry">Yenidən cəhd et</string>
+    <string name="cancel">Ləğv et</string>
+    <string name="save">Yadda saxla</string>
+    <string name="close">Bağla</string>
+    <string name="done">Hazır</string>
+    <string name="success">Uğurlu</string>
+    <string name="cats_fed_count">%d+ pişik qidalandırıldı</string>
+    <string name="active_feeders">fəal qidalandırıcı</string>
+</resources>

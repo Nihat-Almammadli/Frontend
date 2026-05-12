@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_screen">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/bg_screen"
+        app:navigationIcon="@drawable/ic_back"
+        app:title="AI Foto Yoxlaması"
+        app:titleTextColor="@color/ink"
+        app:navigationIconTint="@color/ink" />
+
+    <!-- ─── GROUP: Pre-Submit ─── -->
+    <LinearLayout
+        android:id="@+id/groupPreSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingHorizontal="18dp"
+        android:paddingTop="8dp">
+
+        <!-- Photo preview area -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/ink_20"
+            app:strokeWidth="1dp"
+            app:cardBackgroundColor="@color/ink_5"
+            android:layout_marginBottom="16dp">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:id="@+id/ivPreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:visibility="gone" />
+
+                <!-- Placeholder -->
+                <LinearLayout
+                    android:id="@+id/placeholderGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/ivPlaceholderIcon"
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:src="@android:drawable/ic_menu_camera"
+                        android:alpha="0.3" />
+
+                    <TextView
+                        android:id="@+id/tvPlaceholder"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Foto əlavə edin"
+                        android:textSize="14sp"
+                        android:textColor="@color/ink_40"
+                        android:layout_marginTop="10dp" />
+                </LinearLayout>
+
+                <!-- AI overlay hint -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:orientation="horizontal"
+                    android:padding="12dp"
+                    android:background="@color/orange">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🤖 AI pişiyi avtomatik aşkar edir"
+                        android:textSize="11sp"
+                        android:textColor="#CCFFFFFF"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </FrameLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Camera/Gallery buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <Button
+                android:id="@+id/btnCamera"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="📷 Kamera"
+                android:textColor="@color/orange"
+                android:backgroundTint="@color/orange_bg"
+                android:textStyle="bold"
+                app:cornerRadius="999dp" />
+
+            <Button
+                android:id="@+id/btnGallery"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="🖼 Qalereyа"
+                android:textColor="@color/ink_60"
+                android:backgroundTint="@color/ink_5"
+                android:textStyle="bold"
+                app:cornerRadius="999dp" />
+        </LinearLayout>
+
+        <!-- Submit button -->
+        <Button
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginBottom="24dp"
+            android:text="AI ilə yoxla"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/orange"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:enabled="false"
+            app:cornerRadius="999dp" />
+    </LinearLayout>
+
+    <!-- ─── GROUP: Verifying ─── -->
+    <LinearLayout
+        android:id="@+id/groupVerifying"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingHorizontal="32dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🤖"
+            android:textSize="56sp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/tvVerifyStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Foto analiz edilir..."
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/plus_jakarta_sans"
+            android:textColor="@color/ink"
+            android:layout_marginBottom="20dp" />
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/verifyProgress"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            app:trackCornerRadius="3dp"
+            app:indicatorColor="@color/orange"
+            app:trackColor="@color/orange_bg2"
+            android:progress="0"
+            app:trackThickness="6dp" />
+    </LinearLayout>
+
+    <!-- ─── GROUP: Result ─── -->
+    <LinearLayout
+        android:id="@+id/groupResult"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingHorizontal="24dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tvResultEmoji"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="60sp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvResultTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/plus_jakarta_sans"
+            android:textColor="@color/ink"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvResultSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="13sp"
+            android:textColor="@color/ink_60"
+            android:gravity="center"
+            android:lineSpacingMultiplier="1.5"
+            android:layout_marginBottom="24dp" />
+
+        <!-- AI score badge -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="@color/orange_bg"
+            android:layout_marginBottom="32dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="AI xalı: "
+                    android:textSize="13sp"
+                    android:textColor="@color/orange_dk"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvAiScore"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/orange" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <Button
+            android:id="@+id/btnConfirmResult"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/orange"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:cornerRadius="999dp" />
+    </LinearLayout>
+
+</LinearLayout>
